@@ -1,0 +1,17 @@
+# Runtime state (created by workers during execution)
+.omo/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
